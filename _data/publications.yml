@@ -8,6 +8,13 @@
 #   url:     Main link for the title
 #   links:   Optional extra links, shown as small labels (label: url)
 
+- title: "Towards causal prediction models to guide personalised clinical decisions"
+  authors: "Samuel P. Leighton, Damian Machlanski, Sotirios A. Tsaftaris, Fani Deligianni, Rajeev Krishnadas"
+  venue: "Communications Medicine"
+  details: "6:615"
+  year: 2026
+  url: "https://doi.org/10.1038/s43856-026-02007-5"
+
 - title: "The Challenges of Hyperparameter Tuning for Accurate Causal Effect Estimation"
   authors: "Damian Machlanski, Spyridon Samothrakis, Paul Clarke"
   venue: "Machine Learning"
