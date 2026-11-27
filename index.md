@@ -22,6 +22,7 @@ Before moving to Edinburgh, I obtained my PhD in Computer Science at the Univers
 
 ## News
 
+- Our Perspective on how causal prediction models can guide personalised treatment decisions is out in [Communications Medicine](https://doi.org/10.1038/s43856-026-02007-5).
 - My last PhD paper, on the challenges of hyperparameter tuning for causal effect estimation, is out in [Machine Learning](https://doi.org/10.1007/s10994-026-07140-9).
 - New paper on explainable AI for transparent predictive risk models with health data accepted at [JMIR](https://doi.org/10.2196/105364).
 - Our tutorial on time series causal discovery has been accepted at IEEE Signal Processing Magazine (forthcoming; [preprint](https://arxiv.org/abs/2610.13430)).
